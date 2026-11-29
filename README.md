@@ -5,9 +5,8 @@
 Bu projenin amacı; Amazon e-ticaret satış, stok ve katalog verilerini bir araya getirerek veri kalitesini artırmak, detaylı Keşifsel Veri Analizi (EDA) gerçekleştirmek ve eğitilen **Regresyon Modelleri** ile satış tutarlarını/performansını tahmin etmektir.
 
 ## Kullanılan Veri Seti
-
 Projede aşağıdaki e-ticaret veri dosyaları kullanılmıştır:
-
+* **Veri Seti:** [Amazon E-Commerce Sales Dataset / Kaggle)](https://www.kaggle.com/code/harshilt512/amazon-e-commerce-sales-dataset)
 * **Sale Report.csv:** Amazon sipariş ve satış detayları.
 * **Stock.csv:** Ürün stok miktarları ve maliyet bilgileri.
 * **Cloud Warehouse Compersion Chart.csv:** Ürün kataloğu, ağırlık ve boyut bilgileri.
